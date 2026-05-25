@@ -1,0 +1,26 @@
+{
+  "name": "@lore/exoplanets",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Confirmed worlds from NASA's Exoplanet Archive. Host stars, discovery methods, missions.",
+  "exports": {
+    "./schema": "./schema/index.ts",
+    "./components": "./components/index.ts",
+    "./manifest": "./pack.json"
+  },
+  "scripts": {
+    "fetch": "tsx dataset/fetch.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "react": "catalog:",
+    "sanity": "catalog:"
+  },
+  "devDependencies": {
+    "@types/react": "catalog:",
+    "sanity": "catalog:",
+    "tsx": "catalog:",
+    "typescript": "catalog:"
+  }
+}
