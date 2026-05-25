@@ -1,0 +1,48 @@
+modules = ["nodejs-20"]
+run = "pnpm dev"
+hidden = [".config", ".pnpm-store", "node_modules"]
+
+[nix]
+channel = "stable-24_05"
+
+[deployment]
+deploymentTarget = "autoscale"
+build = ["pnpm", "build"]
+run = ["pnpm", "start"]
+
+[env]
+NEXT_TELEMETRY_DISABLED = "1"
+
+[[ports]]
+localPort = 3000
+externalPort = 80
+
+[packager]
+language = "nodejs"
+
+[packager.features]
+packageSearch = true
+guessImports = true
+
+[workflows]
+runButton = "Lore"
+
+[[workflows.workflow]]
+name = "Lore"
+mode = "sequential"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "pnpm install"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "pnpm dev"
+
+[[workflows.workflow]]
+name = "Setup (run via Replit Agent)"
+mode = "sequential"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "echo 'Ask Replit Agent: Run the Lore setup playbook with the <pack-name> pack. The playbook is at scripts/setup-with-mcp.md.'"

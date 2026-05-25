@@ -1,0 +1,29 @@
+{
+  "name": "exoplanets",
+  "displayName": "Exoplanets",
+  "description": "Confirmed worlds from NASA's Exoplanet Archive. Host stars, discovery methods, and the math of habitability.",
+  "version": "0.1.0",
+  "tagline": "Browse other worlds. Generate fictional ones. Chat with the stargazer.",
+  "source": {
+    "name": "NASA Exoplanet Archive",
+    "url": "https://exoplanetarchive.ipac.caltech.edu/",
+    "license": "Public Domain",
+    "attribution": "This research has made use of the NASA Exoplanet Archive, operated by the California Institute of Technology under contract with NASA's Exoplanet Exploration Program."
+  },
+  "primaryType": "exoplanet",
+  "supportingTypes": ["hostStar", "discoveryMethod", "mission"],
+  "rootRoute": "/worlds",
+  "agentActions": {
+    "generate": "prompts/agent-actions.md#generate",
+    "transform": "prompts/agent-actions.md#transform",
+    "summarize": "prompts/agent-actions.md#summarize"
+  },
+  "agentContext": {
+    "promptPath": "prompts/agent-context.md",
+    "displayName": "Ask the Stargazer",
+    "placeholder": "Ask about a world or a discovery..."
+  },
+  "seedCount": 500,
+  "themeColor": "#1a1f3a",
+  "accentColor": "#f5c542"
+}

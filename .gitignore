@@ -1,0 +1,34 @@
+node_modules
+.pnpm-store
+
+# Build outputs
+.next
+dist
+build
+.sanity
+.turbo
+
+# Generated types
+packages/sanity-types/sanity.types.ts
+packages/sanity-types/schema.json
+
+# Env files
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Replit
+.replit.local
+.upm
+.cache
+
+# Editor
+.vscode
+.idea
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*

@@ -1,0 +1,27 @@
+{
+  "name": "lore",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "An MCP-first Sanity starter for AI content apps. Pick a pack, ask an agent, ship a thing.",
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=10.0.0"
+  },
+  "packageManager": "pnpm@10.30.3",
+  "scripts": {
+    "dev": "pnpm --filter=./frontend dev",
+    "build": "pnpm --filter=./frontend build",
+    "start": "pnpm --filter=./frontend start",
+    "lint": "pnpm --recursive run lint",
+    "format": "oxfmt --write .",
+    "format:check": "oxfmt --check .",
+    "typecheck": "pnpm --recursive run typecheck",
+    "validate": "pnpm format:check && pnpm lint && pnpm typecheck",
+    "pack:list": "node -e \"console.log(require('fs').readdirSync('packs').filter(d => d !== '_template' && require('fs').existsSync('packs/' + d + '/pack.json')).join('\\n'))\""
+  },
+  "devDependencies": {
+    "oxfmt": "catalog:",
+    "typescript": "catalog:"
+  }
+}
