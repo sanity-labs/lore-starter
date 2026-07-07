@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/sanity-labs-lore-starter-badge.png)](https://mseep.ai/app/sanity-labs-lore-starter)
+
 # Lore
 
 A starter for building AI apps with a real backend, built so an agent can scaffold the whole thing for you.
