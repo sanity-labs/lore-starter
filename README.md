@@ -1,5 +1,8 @@
 # Lore
 
+> [!WARNING]
+> **This repository is deprecated and not actively maintained.** For up-to-date information about Sanity's MCP server, see the [Sanity MCP documentation](https://www.sanity.io/docs/ai/mcp-server).
+
 A starter for building AI apps with a real backend, built so an agent can scaffold the whole thing for you.
 
 Pick a domain pack. Ask Claude (or Replit Agent, or Cursor) to set it up. In under five minutes you have a hosted Sanity Studio, seeded data, a Next.js frontend, Agent API and Agent Context wired in, and a URL to share.
